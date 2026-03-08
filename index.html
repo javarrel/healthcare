@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MediCare Plus — Advanced Healthcare Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- EMERGENCY BANNER -->
+  <div class="emergency-banner">
+    <span class="pulse-dot"></span>
+    <strong>24/7 Emergency Hotline:</strong>&nbsp; +1 (800) 911-CARE &nbsp;|&nbsp; Open Every Day, Including Holidays
+    <button class="banner-close" onclick="this.parentElement.style.display='none'" aria-label="Close">✕</button>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <div class="logo-mark">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0e7490"/>
+            <path d="M16 7v18M7 16h18" stroke="white" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="logo-text-wrap">
+          <span class="logo-main">MediCare<em>Plus</em></span>
+          <span class="logo-sub">Advanced Healthcare</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#doctors" class="nav-link">Doctors</a></li>
+        <li><a href="#appointment" class="nav-link">Appointments</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span id="themeIcon">◑</span>
+        </button>
+        <a href="#appointment" class="nav-cta">Book Appointment</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-geo"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span> Trusted by 50,000+ Patients
+      </div>
+      <h1 class="hero-headline">
+        <span class="line reveal">Your Health Is</span>
+        <span class="line reveal delay-1">Our <em>Top Priority</em></span>
+      </h1>
+      <p class="hero-desc reveal delay-2">Compassionate, evidence-based care delivered by world-class specialists. We combine cutting-edge technology with a human touch — because every patient deserves the very best.</p>
+      <div class="hero-btns reveal delay-3">
+        <a href="#appointment" class="btn-primary">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Book Appointment
+        </a>
+        <a href="tel:18009112273" class="btn-emergency">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.0 1.19 2 2 0 012 .01h3a2 2 0 012 1.72c.13.96.36 1.9.69 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.33 1.85.56 2.81.69A2 2 0 0122 16.92z"/></svg>
+          Emergency Contact
+        </a>
+      </div>
+      <div class="hero-stats reveal delay-4">
+        <div class="hstat"><span class="hstat-n">50K+</span><span>Patients Treated</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-n">120+</span><span>Specialists</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-n">25+</span><span>Years of Care</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-n">98%</span><span>Patient Satisfaction</span></div>
+      </div>
+    </div>
+    <div class="hero-image-col reveal delay-2">
+      <div class="hero-img-wrap">
+        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=700&q=80" alt="Doctor with patient"/>
+        <div class="hero-card-float card-1">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          <div><strong>Live Monitoring</strong><span>ICU Suite — Floor 4</span></div>
+        </div>
+        <div class="hero-card-float card-2">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          <div><strong>4.9 ★ Rating</strong><span>2,400+ Reviews</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- TRUST BAND -->
+  <div class="trust-band">
+    <div class="trust-container">
+      <span class="trust-label">Accredited By</span>
+      <div class="trust-logos">
+        <span>WHO Partner</span>
+        <span>JCI Accredited</span>
+        <span>ISO 9001:2015</span>
+        <span>NABH Certified</span>
+        <span>AMA Member</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">What We Offer</span>
+        <h2 class="section-title">Comprehensive <em>Medical Services</em></h2>
+        <p class="section-desc">From routine checkups to complex procedures, our multidisciplinary team delivers exceptional care across every specialty.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal-card">
+          <div class="svc-icon teal">
+            <svg width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3>General Consultation</h3>
+          <p>Comprehensive health assessments, preventive care, and management of chronic conditions by board-certified physicians.</p>
+          <a href="#appointment" class="svc-link">Book Now →</a>
+        </div>
+        <div class="service-card reveal-card">
+          <div class="svc-icon red">
+            <svg width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h3>Emergency Care</h3>
+          <p>Round-the-clock emergency services with rapid response trauma teams and state-of-the-art resuscitation facilities.</p>
+          <a href="tel:18009112273" class="svc-link emergency-link">Call Now →</a>
+        </div>
+        <div class="service-card reveal-card">
+          <div class="svc-icon blue">
+            <svg width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </div>
+          <h3>Diagnostics</h3>
+          <p>Advanced imaging — MRI, CT, PET scans, ultrasound — with rapid turnaround and expert radiologist interpretation.</p>
+          <a href="#appointment" class="svc-link">Learn More →</a>
+        </div>
+        <div class="service-card reveal-card">
+          <div class="svc-icon green">
+            <svg width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+          </div>
+          <h3>Pharmacy</h3>
+          <p>In-house pharmacy stocked with a full formulary, medication counseling, and same-day prescription fulfillment.</p>
+          <a href="#contact" class="svc-link">Contact →</a>
+        </div>
+        <div class="service-card reveal-card">
+          <div class="svc-icon purple">
+            <svg width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <h3>Laboratory Tests</h3>
+          <p>Comprehensive pathology services — blood panels, biopsies, genetic testing — with digital results delivered securely.</p>
+          <a href="#appointment" class="svc-link">Book Now →</a>
+        </div>
+        <div class="service-card reveal-card">
+          <div class="svc-icon orange">
+            <svg width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8H3m16 0h-1M5 16H3m16 0h-1m-9 4H8m9 0h-2"/></svg>
+          </div>
+          <h3>Surgery</h3>
+          <p>Minimally invasive and open surgical procedures across specialties, performed in fully equipped modern operating theatres.</p>
+          <a href="#appointment" class="svc-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONLINE CONSULTATION (OPTIONAL) -->
+  <section class="teleconsult">
+    <div class="container teleconsult-container">
+      <div class="tc-visual reveal">
+        <div class="tc-circle">
+          <svg width="80" height="80" fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="1.2"><path d="M15 10l4.553-2.276A1 1 0 0121 8.723v6.554a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+        </div>
+        <div class="tc-pulse"></div>
+      </div>
+      <div class="tc-content reveal">
+        <span class="eyebrow">New Feature</span>
+        <h2>Online <em>Consultation</em><br>From Home</h2>
+        <p>Connect face-to-face with our doctors via secure video call. Get expert advice, prescriptions, and follow-up care — without leaving your home. Available 8 AM – 10 PM daily.</p>
+        <ul class="tc-features">
+          <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="#0e7490" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Encrypted & HIPAA-compliant</li>
+          <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="#0e7490" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Get prescriptions digitally</li>
+          <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="#0e7490" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Follow-up reminders included</li>
+        </ul>
+        <a href="#appointment" class="btn-primary">Start Video Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTORS -->
+  <section class="doctors section" id="doctors">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Meet Our Team</span>
+        <h2 class="section-title">Expert <em>Doctors &amp; Specialists</em></h2>
+        <p class="section-desc">Our physicians are leaders in their fields — combining academic excellence with genuine, compassionate patient care.</p>
+      </div>
+      <div class="doctors-grid">
+        <div class="doctor-card reveal-card">
+          <div class="doc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&q=80" alt="Dr. James Carter"/>
+            <div class="doc-avail available">Available Today</div>
+          </div>
+          <div class="doc-info">
+            <h3>Dr. James Carter</h3>
+            <span class="doc-spec">Cardiologist</span>
+            <span class="doc-exp">18 Years Experience</span>
+            <div class="doc-rating">★★★★★ <span>4.9</span></div>
+            <button class="btn-profile" onclick="openDoctorModal('Dr. James Carter','Cardiologist','18 Years','https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&q=80','Dr. Carter is a board-certified cardiologist specializing in interventional cardiology and heart failure management. He has performed over 3,000 cardiac procedures and is known for his patient-centered approach and clear communication.')">View Profile</button>
+          </div>
+        </div>
+        <div class="doctor-card reveal-card">
+          <div class="doc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80" alt="Dr. Sarah Mitchell"/>
+            <div class="doc-avail available">Available Today</div>
+          </div>
+          <div class="doc-info">
+            <h3>Dr. Sarah Mitchell</h3>
+            <span class="doc-spec">Neurologist</span>
+            <span class="doc-exp">14 Years Experience</span>
+            <div class="doc-rating">★★★★★ <span>4.8</span></div>
+            <button class="btn-profile" onclick="openDoctorModal('Dr. Sarah Mitchell','Neurologist','14 Years','https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80','Dr. Mitchell is a leading neurologist specializing in stroke treatment, epilepsy, and neurodegenerative disorders. She completed her fellowship at Johns Hopkins and has published over 40 peer-reviewed articles.')">View Profile</button>
+          </div>
+        </div>
+        <div class="doctor-card reveal-card">
+          <div class="doc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80" alt="Dr. Michael Chen"/>
+            <div class="doc-avail busy">Next: Tomorrow</div>
+          </div>
+          <div class="doc-info">
+            <h3>Dr. Michael Chen</h3>
+            <span class="doc-spec">Orthopedic Surgeon</span>
+            <span class="doc-exp">22 Years Experience</span>
+            <div class="doc-rating">★★★★★ <span>4.9</span></div>
+            <button class="btn-profile" onclick="openDoctorModal('Dr. Michael Chen','Orthopedic Surgeon','22 Years','https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80','Dr. Chen is a renowned orthopedic surgeon with expertise in joint replacement, sports medicine injuries, and spinal surgery. He is one of the top-rated surgeons in the region with over 5,000 successful surgeries.')">View Profile</button>
+          </div>
+        </div>
+        <div class="doctor-card reveal-card">
+          <div class="doc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&q=80" alt="Dr. Priya Sharma"/>
+            <div class="doc-avail available">Available Today</div>
+          </div>
+          <div class="doc-info">
+            <h3>Dr. Priya Sharma</h3>
+            <span class="doc-spec">Pediatrician</span>
+            <span class="doc-exp">11 Years Experience</span>
+            <div class="doc-rating">★★★★★ <span>5.0</span></div>
+            <button class="btn-profile" onclick="openDoctorModal('Dr. Priya Sharma','Pediatrician','11 Years','https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&q=80','Dr. Sharma is a beloved pediatrician known for her gentle approach with children of all ages. She specializes in developmental pediatrics, childhood nutrition, and adolescent medicine. Voted Best Pediatrician by patients for 4 consecutive years.')">View Profile</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPOINTMENT -->
+  <section class="appointment section" id="appointment">
+    <div class="container appt-container">
+      <div class="appt-info reveal">
+        <span class="eyebrow">Easy Booking</span>
+        <h2 class="section-title">Schedule Your <em>Appointment</em></h2>
+        <p>Booking with us takes less than 2 minutes. Choose your doctor, pick a time, and we'll confirm within one hour.</p>
+        <div class="appt-steps">
+          <div class="appt-step">
+            <div class="step-num">01</div>
+            <div><strong>Choose a Doctor</strong><p>Browse specialists and select the right fit.</p></div>
+          </div>
+          <div class="appt-step">
+            <div class="step-num">02</div>
+            <div><strong>Pick a Date &amp; Time</strong><p>See real-time availability and book instantly.</p></div>
+          </div>
+          <div class="appt-step">
+            <div class="step-num">03</div>
+            <div><strong>Confirm &amp; Attend</strong><p>Get a confirmation SMS/email with details.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="appt-form-wrap reveal">
+        <form class="appt-form" onsubmit="handleAppointment(event)">
+          <h3>Book Your Visit</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Patient Name</label>
+              <input type="text" placeholder="Full name" required/>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="you@email.com" required/>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+1 (555) 000-0000" required/>
+            </div>
+            <div class="form-group">
+              <label>Select Doctor</label>
+              <select required>
+                <option value="" disabled selected>Choose a doctor</option>
+                <option>Dr. James Carter — Cardiology</option>
+                <option>Dr. Sarah Mitchell — Neurology</option>
+                <option>Dr. Michael Chen — Orthopedics</option>
+                <option>Dr. Priya Sharma — Pediatrics</option>
+                <option>Any Available Doctor</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Preferred Date</label>
+              <input type="date" required/>
+            </div>
+            <div class="form-group">
+              <label>Preferred Time</label>
+              <select>
+                <option>08:00 AM – 09:00 AM</option>
+                <option>09:00 AM – 10:00 AM</option>
+                <option>10:00 AM – 11:00 AM</option>
+                <option>02:00 PM – 03:00 PM</option>
+                <option>03:00 PM – 04:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Reason / Notes</label>
+            <textarea rows="3" placeholder="Brief description of your symptoms or concern..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary full">Confirm Appointment →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about-container">
+      <div class="about-visual reveal">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=600&q=80" alt="Hospital corridor"/>
+        </div>
+        <div class="about-img-secondary">
+          <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?w=400&q=80" alt="Medical team"/>
+        </div>
+        <div class="about-badge">
+          <span class="badge-big">25</span>
+          <span class="badge-small">Years of<br>Excellence</span>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <span class="eyebrow">Who We Are</span>
+        <h2 class="section-title">A Legacy of <em>Healing &amp; Trust</em></h2>
+        <p class="about-text">MediCare Plus has been the region's most trusted healthcare provider since 1999. Built on a foundation of clinical excellence and human compassion, we serve over 50,000 patients annually across 30+ specialties.</p>
+        <p class="about-text">Our 500-bed multi-specialty hospital combines the latest medical technology with a deeply personal approach to care — ensuring every patient feels heard, understood, and expertly treated.</p>
+        <div class="about-values">
+          <div class="value-item">
+            <div class="value-icon">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+            </div>
+            <div><strong>120+ Specialists</strong><p>Board-certified doctors from the world's top medical schools.</p></div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div><strong>Modern Equipment</strong><p>Latest-generation diagnostic and surgical technology.</p></div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div><strong>24/7 Emergency Care</strong><p>Round-the-clock critical care and emergency response.</p></div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div><strong>HIPAA Compliant</strong><p>Your health data is safe, private, and always protected.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Common Questions</span>
+        <h2 class="section-title">Frequently <em>Asked Questions</em></h2>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item reveal-card" onclick="toggleFaq(this)">
+          <div class="faq-q">Do I need a referral to see a specialist? <span class="faq-icon">+</span></div>
+          <div class="faq-a">In most cases, you can book directly with our specialists without a referral. However, your insurance may require one. Contact us and we'll help navigate your coverage.</div>
+        </div>
+        <div class="faq-item reveal-card" onclick="toggleFaq(this)">
+          <div class="faq-q">What insurance plans do you accept? <span class="faq-icon">+</span></div>
+          <div class="faq-a">We accept most major insurance plans including BlueCross BlueShield, Aetna, Cigna, UnitedHealth, Medicare, and Medicaid. Call us to verify your specific plan coverage.</div>
+        </div>
+        <div class="faq-item reveal-card" onclick="toggleFaq(this)">
+          <div class="faq-q">How early should I arrive for my appointment? <span class="faq-icon">+</span></div>
+          <div class="faq-a">We recommend arriving 15–20 minutes before your appointment to complete check-in and any necessary paperwork. First-time patients should arrive 30 minutes early.</div>
+        </div>
+        <div class="faq-item reveal-card" onclick="toggleFaq(this)">
+          <div class="faq-q">Can I access my medical records online? <span class="faq-icon">+</span></div>
+          <div class="faq-a">Yes! Our patient portal gives you 24/7 access to your medical history, test results, prescriptions, and appointment history. Ask at reception for your secure login credentials.</div>
+        </div>
+        <div class="faq-item reveal-card" onclick="toggleFaq(this)">
+          <div class="faq-q">Is parking available at the hospital? <span class="faq-icon">+</span></div>
+          <div class="faq-a">We offer free covered parking for all patients and visitors on all floors of our multi-storey car park. Valet service is also available at the main entrance from 7 AM to 9 PM.</div>
+        </div>
+        <div class="faq-item reveal-card" onclick="toggleFaq(this)">
+          <div class="faq-q">What should I bring to my first appointment? <span class="faq-icon">+</span></div>
+          <div class="faq-a">Please bring a government-issued photo ID, insurance card, list of current medications, any prior medical records relevant to your visit, and any referral letter if applicable.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Patient Stories</span>
+        <h2 class="section-title">What Our <em>Patients Say</em></h2>
+      </div>
+      <div class="testi-wrapper">
+        <div class="testi-track" id="testiTrack">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"The cardiology team at MediCare Plus saved my life. Dr. Carter's expertise and bedside manner are extraordinary. I was terrified, but every nurse and doctor made me feel completely cared for. I couldn't be more grateful."</p>
+            <div class="testi-author">
+              <img src="https://i.pravatar.cc/56?img=11" alt="Robert"/>
+              <div><strong>Robert A.</strong><span>Cardiac Patient, 2023</span></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"My daughter has been Dr. Sharma's patient since birth. She is patient, knowledgeable, and genuinely wonderful with children. The clinic is always spotless and the staff is incredibly warm and professional."</p>
+            <div class="testi-author">
+              <img src="https://i.pravatar.cc/56?img=47" alt="Maria"/>
+              <div><strong>Maria G.</strong><span>Parent, Pediatrics Ward</span></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"After my knee replacement with Dr. Chen, I'm back to hiking and cycling at 62. His surgical skill and the physio team's rehab program were phenomenal. World-class care from start to finish."</p>
+            <div class="testi-author">
+              <img src="https://i.pravatar.cc/56?img=67" alt="David"/>
+              <div><strong>David L.</strong><span>Orthopedics Patient</span></div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"The online consultation feature was a lifesaver for my busy schedule. I spoke with Dr. Mitchell about my migraines within 2 hours of booking. Professional, thorough, and the digital prescription arrived instantly."</p>
+            <div class="testi-author">
+              <img src="https://i.pravatar.cc/56?img=32" alt="Aisha"/>
+              <div><strong>Aisha T.</strong><span>Neurology Patient</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-controls">
+          <button class="testi-btn" onclick="slideTest(-1)">←</button>
+          <div id="testiDots" class="testi-dots"></div>
+          <button class="testi-btn" onclick="slideTest(1)">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="eyebrow">Reach Us</span>
+        <h2 class="section-title">Get In <em>Touch</em></h2>
+        <p class="contact-desc">We're here whenever you need us. Our patient care coordinators are available to answer your questions and help you navigate your care.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="ci-icon">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <div>
+              <strong>Address</strong>
+              <span>1247 Medical Center Drive, Suite 100<br/>New York, NY 10001</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 010 1.19 2 2 0 012 .01h3a2 2 0 012 1.72c.13.96.36 1.9.69 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.33 1.85.56 2.81.69A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <strong>Phone</strong>
+              <span>+1 (212) 555-7890 (General)<br/>+1 (800) 911-CARE (Emergency)</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <span>appointments@medicareplus.com<br/>info@medicareplus.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <strong>Hours</strong>
+              <span>Mon–Fri: 7:00 AM – 8:00 PM<br/>Sat–Sun: 8:00 AM – 5:00 PM<br/>Emergency: 24/7</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal">
+        <form class="contact-form" onsubmit="handleContact(event)">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="Full name" required/>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="you@email.com" required/>
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" placeholder="+1 (555) 000-0000"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <select>
+              <option>General Inquiry</option>
+              <option>Appointment Question</option>
+              <option>Billing</option>
+              <option>Medical Records</option>
+              <option>Feedback</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="4" placeholder="How can we help you today?" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full">Send Message →</button>
+        </form>
+      </div>
+    </div>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d48369.7099!2d-74.006!3d40.7128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a22a3bda30d%3A0xb89d1fe6bc499443!2sNew+York%2C+NY!5e0!3m2!1sen!2sus!4v1700000000000" width="100%" height="360" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- LIVE CHAT BUBBLE -->
+  <div class="live-chat" id="liveChat" onclick="toggleChat()">
+    <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+    <span class="chat-label">Live Help</span>
+    <span class="chat-badge">1</span>
+  </div>
+  <div class="chat-popup" id="chatPopup">
+    <div class="chat-header">
+      <div class="chat-agent"><div class="agent-dot"></div><div><strong>Patient Support</strong><span>Typically replies in 2 min</span></div></div>
+      <button onclick="toggleChat()" class="chat-close">✕</button>
+    </div>
+    <div class="chat-body">
+      <div class="chat-msg">👋 Hi there! How can we help you today?</div>
+      <div class="chat-msg">You can ask about appointments, services, or doctors.</div>
+    </div>
+    <div class="chat-input-wrap">
+      <input type="text" placeholder="Type a message..." class="chat-input" onkeydown="chatEnter(event)"/>
+      <button onclick="sendChatMsg()" class="chat-send">→</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <div class="logo-mark">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#0e7490"/><path d="M16 7v18M7 16h18" stroke="white" stroke-width="3" stroke-linecap="round"/></svg>
+          </div>
+          <div class="logo-text-wrap">
+            <span class="logo-main">MediCare<em>Plus</em></span>
+          </div>
+        </a>
+        <p>Your trusted partner in health since 1999. Compassionate care, clinical excellence, every day.</p>
+        <div class="emergency-footer">
+          <span class="pulse-dot red"></span>
+          <strong>Emergency: +1 (800) 911-CARE</strong>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social" aria-label="Facebook">ⓕ</a>
+          <a href="#" class="social" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social" aria-label="Instagram">❤︎</a>
+          <a href="#" class="social" aria-label="YouTube">🇾🇹</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#doctors">Our Doctors</a></li>
+          <li><a href="#appointment">Appointments</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">General Consultation</a></li>
+          <li><a href="#">Emergency Care</a></li>
+          <li><a href="#">Diagnostics & Imaging</a></li>
+          <li><a href="#">Pharmacy</a></li>
+          <li><a href="#">Laboratory</a></li>
+          <li><a href="#">Surgery Center</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Patient Resources</h4>
+        <ul>
+          <li><a href="#">Patient Portal</a></li>
+          <li><a href="#">Online Consultation</a></li>
+          <li><a href="#">Insurance & Billing</a></li>
+          <li><a href="#">Health Blog</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 John Varrel Magbanua. All Rights Reserved.</p>
+      <div class="footer-legal">
+        <a href="#">HIPAA Notice</a>
+        <a href="#">Accessibility</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DOCTOR MODAL -->
+  <div class="modal-overlay" id="doctorModal">
+    <div class="modal-box doc-modal">
+      <button class="modal-close" onclick="closeDoctorModal()">✕</button>
+      <div class="doc-modal-header">
+        <img id="docModalImg" src="" alt=""/>
+        <div>
+          <h2 id="docModalName"></h2>
+          <span id="docModalSpec" class="doc-spec"></span>
+          <span id="docModalExp" class="doc-exp"></span>
+          <div class="doc-rating">★★★★★</div>
+        </div>
+      </div>
+      <p id="docModalBio" class="doc-modal-bio"></p>
+      <button class="btn-primary" onclick="closeDoctorModal(); document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">Book Appointment</button>
+    </div>
+  </div>
+
+  <!-- SUCCESS TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
